@@ -1,0 +1,142 @@
+
+.hero-image {
+    height: 50%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+#main-hero-img {
+    background-image: url("main-bg-test.jpg");
+}
+
+#main-hero-txt {
+    text-align: center;
+    position: relative;
+    margin-left: 25%;
+    margin-right: 25%;
+    top: 25%;
+    color: white;
+    border-style: solid;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgba(0, 0, 0, 0.233);
+}
+
+#about-hero-img {
+    background-image: url("inner-header-staff.jpg");
+}
+
+#about-hero-txt {
+    text-align: center;
+    position: relative;
+    margin-left: 25%;
+    margin-right: 25%;
+    top: 25%;
+    color: white;
+    margin-top: 15%;
+    font-size: 35px;
+    
+}
+
+#aht {
+    margin-left: 50%;
+}
+
+#schedule {
+    margin: 25px;
+    padding: 8px;
+    font-size: larger;
+    border-style: solid;
+    border-color: rgb(57, 87, 116);
+    border-radius: 15px;
+    background-color: rgb(57, 87, 116);
+    color: aliceblue;
+}
+
+#ministries {
+    margin: 50px;
+    text-align: center;
+    font-size: 52px;
+}
+
+#sgs {
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+#tt {
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+#mo {
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+#sermons-txt {
+    text-align: center;
+    font-size: 85px;
+}
+
+#sermons-undertxt {
+    text-align: center;
+}
+
+#sermon-audio-btn {
+
+}
+
+#rowingmyboat {
+
+}
+
+#ftxt {
+    font-size: 12px;
+    color: aliceblue;
+    text-align: center;
+    padding-top: 50px;
+    
+}
+
+.col-7 {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 16px;
+    color: rgb(57, 87, 116);
+    padding: 8px;
+    border-style: solid;
+    border-radius: 15px;
+    border-color: rgb(252, 252, 252);
+    background-color: rgb(252, 252, 252);
+}
+
+#col-7-p {
+    text-align: left;
+    text-indent: 25px;
+    color: black;
+}
+
+#lh1 {
+    text-align: center;
+    font-size: 70px;
+    margin-top: 65px;
+    margin-bottom: 60px;
+}
+
+.footer {
+    background-color: rgb(57, 87, 116);
+    width: 100%;
+    height: 300px;
+    margin-top: 25px;
+}
+
+#statements {
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: calc(50%);
+    margin-left: 25%;
+    margin-right: 25%;
+}
